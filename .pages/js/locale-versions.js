@@ -1,1 +1,1 @@
-window.COUPON_LOCALE_VERSIONS={"en": "88c3d9d9e22b", "kk": "b6e3cdff04c8", "tt": "358322e3f1f3", "uz": "eafd6fc0d7dc", "zh": "3106f5f4fcf6"};
+window.COUPON_LOCALE_VERSIONS={"en": "f419a092725b", "kk": "b779d75ed861", "tt": "cf48c5533b94", "uz": "3a08fedadd16", "zh": "e6edcfd7b13a"};
