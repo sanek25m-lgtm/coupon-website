@@ -110,25 +110,3 @@
     }
   }
 })();
-
-/* Cloudflare Web Analytics, limited to the intended GitHub Pages project. */
-(() => {
-  const HOST = 'sanek25m-lgtm.github.io';
-  const ROOT = '/coupon-website';
-  const SITE_TAG = '26e1b0eb70cc48f1b920e95468a0f61c';
-  const SRC = 'https://static.cloudflareinsights.com/beacon.min.js';
-  if (!/^[a-f0-9]{32}$/i.test(SITE_TAG) || location.hostname !== HOST ||
-      !(location.pathname === ROOT || location.pathname.startsWith(ROOT + '/')) ||
-      navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true || navigator.webdriver ||
-      document.querySelector('script[data-couponatlas-cf-analytics], script[src^="'+SRC+'"]')) return;
-  if (ROOT === '/kod-kupona') {
-    try { if (localStorage.getItem('kodkupona_analytics_consent_v1') !== 'yes') return; }
-    catch (_) { return; }
-  }
-  const tag = document.createElement('script');
-  tag.src = SRC;
-  tag.type = 'module';
-  tag.setAttribute('data-couponatlas-cf-analytics', '1');
-  tag.setAttribute('data-cf-beacon', JSON.stringify({token: SITE_TAG}));
-  document.head.appendChild(tag);
-})();
