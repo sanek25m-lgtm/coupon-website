@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "admitad",
   "website_id": 3016388,
-  "imported_at": "2026-12-21T11:05:13Z",
-  "stock_verified_at": "2026-12-21T11:05:13Z",
+  "imported_at": "2026-12-22T10:41:36Z",
+  "stock_verified_at": "2026-12-22T10:41:36Z",
   "import_status": "ok",
   "stock_evidence_basis": "positive_signal_in_merchant_feed",
   "product_count": 300,
@@ -22,7 +22,7 @@
     }
   ],
   "limit_per_shop": 100,
-  "last_attempt_at": "2026-12-21T11:05:13Z",
+  "last_attempt_at": "2026-12-22T10:41:36Z",
   "last_error": null,
   "selection_report": {
     "feeds_total": 23,
@@ -30,33 +30,33 @@
     "shops": [
       {
         "name": "Am Pm store RU",
-        "rows_read": 825,
-        "rejected_stock": 239,
-        "eligible_rows": 586,
-        "unique_eligible": 586,
+        "rows_read": 824,
+        "eligible_rows": 589,
+        "rejected_stock": 235,
+        "unique_eligible": 589,
         "selected": 100,
-        "excluded_by_limit": 486,
+        "excluded_by_limit": 489,
         "below_limit_reason": null
       },
       {
         "name": "xcom-shop.ru",
-        "rows_read": 436308,
-        "eligible_rows": 435811,
+        "rows_read": 438996,
+        "eligible_rows": 438495,
         "rejected_stock": 493,
-        "duplicate_rows": 257059,
-        "rejected_fields_or_price": 4,
-        "unique_eligible": 178752,
+        "duplicate_rows": 257252,
+        "rejected_fields_or_price": 8,
+        "unique_eligible": 181243,
         "selected": 100,
-        "excluded_by_limit": 178652,
+        "excluded_by_limit": 181143,
         "below_limit_reason": null
       },
       {
         "name": "РЕДМОНД RU",
-        "rows_read": 839,
-        "eligible_rows": 839,
-        "unique_eligible": 839,
+        "rows_read": 810,
+        "eligible_rows": 810,
+        "unique_eligible": 810,
         "selected": 100,
-        "excluded_by_limit": 739,
+        "excluded_by_limit": 710,
         "below_limit_reason": null
       }
     ]
@@ -67,33 +67,33 @@
     "shops": [
       {
         "name": "Am Pm store RU",
-        "rows_read": 825,
-        "rejected_stock": 239,
-        "eligible_rows": 586,
-        "unique_eligible": 586,
+        "rows_read": 824,
+        "eligible_rows": 589,
+        "rejected_stock": 235,
+        "unique_eligible": 589,
         "selected": 100,
-        "excluded_by_limit": 486,
+        "excluded_by_limit": 489,
         "below_limit_reason": null
       },
       {
         "name": "xcom-shop.ru",
-        "rows_read": 436308,
-        "eligible_rows": 435811,
+        "rows_read": 438996,
+        "eligible_rows": 438495,
         "rejected_stock": 493,
-        "duplicate_rows": 257059,
-        "rejected_fields_or_price": 4,
-        "unique_eligible": 178752,
+        "duplicate_rows": 257252,
+        "rejected_fields_or_price": 8,
+        "unique_eligible": 181243,
         "selected": 100,
-        "excluded_by_limit": 178652,
+        "excluded_by_limit": 181143,
         "below_limit_reason": null
       },
       {
         "name": "РЕДМОНД RU",
-        "rows_read": 839,
-        "eligible_rows": 839,
-        "unique_eligible": 839,
+        "rows_read": 810,
+        "eligible_rows": 810,
+        "unique_eligible": 810,
         "selected": 100,
-        "excluded_by_limit": 739,
+        "excluded_by_limit": 710,
         "below_limit_reason": null
       }
     ]
