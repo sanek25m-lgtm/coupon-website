@@ -1,5 +1,22 @@
 [
  {
+  "id": "1000000974566",
+  "name": "Скидка 6% на один заказ",
+  "desc": "",
+  "code": "happy_year",
+  "merchant": "Doctorslon KZ",
+  "logo": "http://cdn.admitad.com/campaign/images/2023/8/14/40417-364de08f3dd8504e.svg",
+  "url": "https://yknhc.com/g/7lrvmzprnbcedc2937b4ef285ae838/?i=3",
+  "start": "2026-12-25T00:00:00+00:00",
+  "ins": "",
+  "cat": "Personal Care & Pharmacy",
+  "kind": "promocode",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-01-10T23:59:00+00:00",
+  "urlc": "https://yknhc.com/g/7lrvmzprnbcedc2937b4ef285ae838/?i=3"
+ },
+ {
   "id": "1000000974476",
   "name": "Скидка 10%",
   "desc": "",
@@ -1224,23 +1241,6 @@
   "urlc": "https://dhwnh.com/g/dj6gmg1eg7cedc2937b43d96fce434/?i=3&erid=2bL9aMPo2e49hMef4rrUmPzDZy"
  },
  {
-  "id": "1000000973465",
-  "name": "скидка 10 000 рублей по промокоду на смартфоны и гаджеты",
-  "desc": "",
-  "code": "Приз2026",
-  "merchant": "Интернет-магазин «билайн»",
-  "logo": "http://cdn.admitad.com/campaign/images/2024/3/14/93978-d66433080849299d.svg",
-  "url": "https://rcpsj.com/g/f7fl4f7etmcedc2937b4dbadac95b8/?i=3&erid=2bL9aMPo2e49hMef4rrUmPzDVg",
-  "start": "2026-12-18T00:00:00+00:00",
-  "ins": "",
-  "cat": "Computers & Electronics",
-  "kind": "promocode",
-  "tag": "",
-  "source": "admitad",
-  "end": "2026-12-25T23:59:00+00:00",
-  "urlc": "https://rcpsj.com/g/f7fl4f7etmcedc2937b4dbadac95b8/?i=3&erid=2bL9aMPo2e49hMef4rrUmPzDVg"
- },
- {
   "id": "1000000973386",
   "name": "Подарок при покупке от 6 500 рублей",
   "desc": "Состав подарка: Ночной крем для кожи вокруг глаз «Преображение & Сила суперингредиентов» 15 мл\r\n\r\nСуммируется с др. скидками, акциями. Не суммируется с др. промокодами.\r\n\r\n*Подарок при покупке от 6500р в одном чеке после применения всех скидок по промокоду ADM6500 в интернет-магазине erborian.ru 27.11.26-31.01.27г включительно. Подарок: Ночной крем для кожи вокруг глаз Преображение & Сила суперингредиентов 15 мл. Компания оставляет за собой право на замену подарка. Суммируется с др. акциями и скидками. Не суммируется с др. промокодами. ООО«Л’Окситан Рус», 119049, г.Москва, ул.Шаболовка, д.10,к.2,1эт., пом.№I,ч.ком.№2, ОГРН1067746721239. Не является офертой. Реклама. Товар сертифицирован.",
@@ -1562,23 +1562,6 @@
   "source": "admitad",
   "end": "2027-01-10T23:59:00+00:00",
   "urlc": "https://yknhc.com/g/0dew5qfec4cedc2937b4997e7bb61c/?i=3&erid=2bL9aMPo2e49hMef4rrUmPxY1V"
- },
- {
-  "id": "1000000973287",
-  "name": "Скидки до 30% на подарочные наборы",
-  "desc": "Только онлайн\r\n\r\nСноска:\r\n*В интернет-магазине loccitane.ru 14-25.12.26г включительно. Скидки до 30% на подарочные наборы. Скидки по клубным, партнерским и бонусным картам, др.скидки и промокоды не распространяются на наборы по спец.ценам. Может отличаться от изображённого. Отменяет др. акции. Подробности на loccitane.ru/sales/ ООО «Л’Окситан Рус»,119049,г.Москва,ул.Шаболовка,д. 10,к.2,1эт., пом.№I,ч.ком №2,ОГРН1067746721239. Не является офертой. Реклама. Товар сертифицирован.",
-  "code": "",
-  "merchant": "Loccitane RU",
-  "logo": "http://cdn.admitad.com/campaign/images/2023/3/13/4462-eb974a0ca795e884.svg",
-  "url": "https://bednari.com/g/3oq48sp0mncedc2937b4837df07f47/?i=3&erid=2bL9aMPo2e49hMef4rrUmPxXw9",
-  "start": "2026-12-14T00:00:00+00:00",
-  "ins": "",
-  "cat": "Personal Care & Pharmacy",
-  "kind": "action",
-  "tag": "",
-  "source": "admitad",
-  "end": "2026-12-25T23:59:00+00:00",
-  "urlc": "https://bednari.com/g/3oq48sp0mncedc2937b4837df07f47/?i=3&erid=2bL9aMPo2e49hMef4rrUmPxXw9"
  },
  {
   "id": "1000000973253",
@@ -3407,13 +3390,13 @@
   "merchant": "SUNLIGHT  RU",
   "logo": "http://cdn.admitad.com/campaign/images/2025/6/24/131211-d15b390a5d4489c5.svg",
   "url": "https://kdbov.com/g/zdhsmhdjybcedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1MJS5",
-  "start": "2026-12-24T00:00:00+00:00",
+  "start": "2026-12-25T00:00:00+00:00",
   "ins": "",
   "cat": "Watches & Jewelry",
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-25T23:59:00+00:00",
+  "end": "2026-12-28T23:59:00+00:00",
   "urlc": "https://kdbov.com/g/zdhsmhdjybcedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1MJS5"
  },
  {
@@ -3424,13 +3407,13 @@
   "merchant": "SUNLIGHT  RU",
   "logo": "http://cdn.admitad.com/campaign/images/2025/6/24/131211-d15b390a5d4489c5.svg",
   "url": "https://kdbov.com/g/d875lwsjxwcedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1MJS4",
-  "start": "2026-12-24T00:00:00+00:00",
+  "start": "2026-12-25T00:00:00+00:00",
   "ins": "",
   "cat": "Watches & Jewelry",
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-25T23:59:00+00:00",
+  "end": "2026-12-28T23:59:00+00:00",
   "urlc": "https://kdbov.com/g/d875lwsjxwcedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1MJS4"
  },
  {
@@ -3441,13 +3424,13 @@
   "merchant": "SUNLIGHT  RU",
   "logo": "http://cdn.admitad.com/campaign/images/2025/6/24/131211-d15b390a5d4489c5.svg",
   "url": "https://kdbov.com/g/ydylyomphkcedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1MJS3",
-  "start": "2026-12-24T00:00:00+00:00",
+  "start": "2026-12-25T00:00:00+00:00",
   "ins": "",
   "cat": "Watches & Jewelry",
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-25T23:59:00+00:00",
+  "end": "2026-12-28T23:59:00+00:00",
   "urlc": "https://kdbov.com/g/ydylyomphkcedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1MJS3"
  },
  {
@@ -3458,13 +3441,13 @@
   "merchant": "SUNLIGHT  RU",
   "logo": "http://cdn.admitad.com/campaign/images/2025/6/24/131211-d15b390a5d4489c5.svg",
   "url": "https://kdbov.com/g/kxlzcrn5wucedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1Lydz",
-  "start": "2026-12-24T00:00:00+00:00",
+  "start": "2026-12-25T00:00:00+00:00",
   "ins": "",
   "cat": "Watches & Jewelry",
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-25T23:59:00+00:00",
+  "end": "2026-12-28T23:59:00+00:00",
   "urlc": "https://kdbov.com/g/kxlzcrn5wucedc2937b47e3887fff8/?i=3&erid=2bL9aMPo2e49hMef4rrUf1Lydz"
  },
  {
@@ -8088,7 +8071,7 @@
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-31T23:59:00+00:00",
+  "end": "2027-01-31T23:59:00+00:00",
   "urlc": "https://yknhc.com/g/f9gp1r61ldcedc2937b4bdf11f4fb4/?i=3&erid=2bL9aMPo2e49hMef4rrU6GA9ZU"
  },
  {
@@ -10105,13 +10088,13 @@
   "merchant": "UVI RU",
   "logo": "http://cdn.admitad.com/campaign/images/2026/8/29/110053-a3c76033a7558ce8.svg",
   "url": "https://lsuix.com/g/4rhrozcrf3cedc2937b453ffbda828/?i=3&erid=2bL9aMPo2e49hMef4rrTrzkbGX",
-  "start": "2026-06-19T00:00:00+00:00",
+  "start": "2026-12-25T00:00:00+00:00",
   "ins": "",
   "cat": "Clothing",
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-31T23:59:00+00:00",
+  "end": "2027-12-31T23:59:00+00:00",
   "urlc": "https://lsuix.com/g/4rhrozcrf3cedc2937b453ffbda828/?i=3&erid=2bL9aMPo2e49hMef4rrTrzkbGX"
  },
  {
@@ -10128,7 +10111,7 @@
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-31T23:59:00+00:00",
+  "end": "2027-01-31T23:59:00+00:00",
   "urlc": "https://xpuvo.com/g/adxaf546nmcedc2937b445f5c1a381/?i=3&erid=2bL9aMPo2e49hMef4rrTrzjuzx"
  },
  {
@@ -10145,7 +10128,7 @@
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-31T23:59:00+00:00",
+  "end": "2027-01-31T23:59:00+00:00",
   "urlc": "https://xpuvo.com/g/h2k8y24qehcedc2937b445f5c1a381/?i=3&erid=2bL9aMPo2e49hMef4rrTrzjurF"
  },
  {
@@ -12610,7 +12593,7 @@
   "kind": "action",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-31T23:59:00+00:00",
+  "end": "2027-01-31T23:59:00+00:00",
   "urlc": "https://rcpsj.com/g/e4hdx8by9kcedc2937b478ec4c4caa/?i=3&erid=2bL9aMPo2e49hMef4rqyKafBaJ"
  },
  {
@@ -16276,13 +16259,13 @@
   "merchant": "UVI RU",
   "logo": "http://cdn.admitad.com/campaign/images/2026/8/29/110053-a3c76033a7558ce8.svg",
   "url": "https://lsuix.com/g/l8odamlstxcedc2937b453ffbda828/?i=3&erid=2bL9aMPo2e49hMef4rqUSTXziy",
-  "start": "2026-06-19T00:00:00+00:00",
+  "start": "2026-12-25T00:00:00+00:00",
   "ins": "",
   "cat": "Watches & Jewelry",
   "kind": "promocode",
   "tag": "",
   "source": "admitad",
-  "end": "2026-12-31T23:59:00+00:00",
+  "end": "2027-12-31T23:59:00+00:00",
   "urlc": "https://lsuix.com/g/l8odamlstxcedc2937b453ffbda828/?i=3&erid=2bL9aMPo2e49hMef4rqUSTXziy"
  },
  {
@@ -16794,6 +16777,23 @@
   "source": "admitad",
   "end": "",
   "urlc": "https://zejcl.com/g/no89e2oc90cedc2937b41ebfd6fcfa/?i=3&erid=2bL9aMPo2e49hMef4rqUDRTePr"
+ },
+ {
+  "id": "1000000850856",
+  "name": "Скидка 3% новым клиентам на любой заказ",
+  "desc": "Размер скидки - не более 500 рублей",
+  "code": "admitad3",
+  "merchant": "Афиша.ру",
+  "logo": "http://cdn.admitad.com/campaign/images/2022/9/6/28722-3ce6e24a3dc84452.svg",
+  "url": "https://yyczo.com/g/l846kfi43hcedc2937b47e7188537c/?i=3&erid=2bL9aMPo2e49hMef4rqUDRSyxu",
+  "start": "2026-12-25T12:19:00+00:00",
+  "ins": "",
+  "cat": "Services",
+  "kind": "promocode",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-03-31T23:59:00+00:00",
+  "urlc": "https://yyczo.com/g/l846kfi43hcedc2937b47e7188537c/?i=3&erid=2bL9aMPo2e49hMef4rqUDRSyxu"
  },
  {
   "id": "1000000850811",
@@ -19769,6 +19769,23 @@
   "source": "admitad",
   "end": "",
   "urlc": "https://kpwfp.com/g/6mkgn1e0ijcedc2937b426a738318c/?i=3&erid=2bL9aMPo2e49hMef4piUAjU7jV"
+ },
+ {
+  "id": "1000000793508",
+  "name": "Скидка -5%",
+  "desc": "",
+  "code": "ADMITAD",
+  "merchant": "MirCli",
+  "logo": "http://cdn.admitad.com/campaign/images/2023/3/13/17152-5698b1c943bdc279.svg",
+  "url": "https://codeaven.com/g/aaxh20c1f3cedc2937b4bb1376ef59/?i=3&erid=2bL9aMPo2e49hMef4piU4LrDGk",
+  "start": "2026-12-25T12:20:00+00:00",
+  "ins": "",
+  "cat": "Homeware",
+  "kind": "promocode",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-12-31T23:59:00+00:00",
+  "urlc": "https://codeaven.com/g/aaxh20c1f3cedc2937b4bb1376ef59/?i=3&erid=2bL9aMPo2e49hMef4piU4LrDGk"
  },
  {
   "id": "1000000793338",
@@ -26673,6 +26690,23 @@
   "urlc": "https://dorinebeaumont.com/g/7j09vdn29icedc2937b494cf89477e/?i=3&erid=2bL9aMPo2e49hMef4peznUZR2E"
  },
  {
+  "id": "1000000463398",
+  "name": "Акция - Скидка 500 р для покупок от 3500 руб. на первую покупку",
+  "desc": "Скидка не применяется на покупку билетов кино.",
+  "code": "admitad",
+  "merchant": "Афиша.ру",
+  "logo": "http://cdn.admitad.com/campaign/images/2022/9/6/28722-3ce6e24a3dc84452.svg",
+  "url": "https://yyczo.com/g/av5jqs0ud3cedc2937b47e7188537c/?i=3&erid=5jtCeReNwxHpfQTEvHs8m1C",
+  "start": "2026-12-25T12:19:00+00:00",
+  "ins": "",
+  "cat": "Services",
+  "kind": "promocode",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-03-31T23:59:00+00:00",
+  "urlc": "https://yyczo.com/g/av5jqs0ud3cedc2937b47e7188537c/?i=3&erid=5jtCeReNwxHpfQTEvHs8m1C"
+ },
+ {
   "id": "1000000462918",
   "name": "Пачка чая в подарок на выбор",
   "desc": "при покупке 6 пачек чая по 250 г",
@@ -28730,6 +28764,40 @@
   "urlc": "https://bednari.com/g/v2uofilbnpcedc2937b47b589e8ac4/?i=3"
  },
  {
+  "id": "1000000347438",
+  "name": "Товар дня!",
+  "desc": "Ежедневное обновление товара дня!",
+  "code": "",
+  "merchant": "MirCli",
+  "logo": "http://cdn.admitad.com/campaign/images/2023/3/13/17152-5698b1c943bdc279.svg",
+  "url": "https://codeaven.com/g/sr6knk8edncedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1pSb1Jifi",
+  "start": "2026-12-25T12:20:00+00:00",
+  "ins": "",
+  "cat": "Homeware",
+  "kind": "action",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-12-31T23:59:00+00:00",
+  "urlc": "https://codeaven.com/g/sr6knk8edncedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1pSb1Jifi"
+ },
+ {
+  "id": "1000000347437",
+  "name": "Акционные предложения!",
+  "desc": "Все Акционные предложения на одной странице",
+  "code": "",
+  "merchant": "MirCli",
+  "logo": "http://cdn.admitad.com/campaign/images/2023/3/13/17152-5698b1c943bdc279.svg",
+  "url": "https://codeaven.com/g/1g6ow5eh72cedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1pSb1Jifh",
+  "start": "2026-12-25T12:20:00+00:00",
+  "ins": "",
+  "cat": "Homeware",
+  "kind": "action",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-12-31T23:59:00+00:00",
+  "urlc": "https://codeaven.com/g/1g6ow5eh72cedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1pSb1Jifh"
+ },
+ {
   "id": "1000000347435",
   "name": "Выгода при оплате картой!",
   "desc": "ПРИ ОПЛАТЕ КАРТОЙ ЗАКАЗА НА САЙТЕ  - ДОПОЛНИТЕЛЬНАЯ СКИДКА*!\r\nПри оплате заказа картой на сайте Вы получаете дополнительную скидку 5% от cуммы заказа.  \r\n\r\nЖелаем Вам выгодных покупок!\r\n\r\n*Скидка рассчитывается от суммы заказа. Перед оплатой уточняйте наличие товара на складе у операторов. Скидка действует только для товаров с возможностью онлайн-оплаты",
@@ -29733,6 +29801,23 @@
   "urlc": "https://rzekl.com/g/5rx5zviqdacedc2937b4ae23feba3e/?i=3"
  },
  {
+  "id": "1000000242540",
+  "name": "Выгодная покупка, уцененные товары",
+  "desc": "Ввод промокода не требуется, скидка распространяется на товары с какими то недочетами",
+  "code": "",
+  "merchant": "MirCli",
+  "logo": "http://cdn.admitad.com/campaign/images/2023/3/13/17152-5698b1c943bdc279.svg",
+  "url": "https://codeaven.com/g/3w6m4rm7xncedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1nx4774iJ",
+  "start": "2026-12-25T12:20:00+00:00",
+  "ins": "",
+  "cat": "Homeware",
+  "kind": "action",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-12-31T23:59:00+00:00",
+  "urlc": "https://codeaven.com/g/3w6m4rm7xncedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1nx4774iJ"
+ },
+ {
   "id": "1000000240974",
   "name": "Подарок на выбор в День Рождения!",
   "desc": "На день рождения мы дарим Вам на выбор одно из 7 блюд нашего меню:\r\nПицца Вегетарианская 30 см;\r\nПицца Пепперони 30 см;\r\nПицца Ассорти острая 30 см;\r\nПицца Аппетитная Курочка 30 см;\r\nПицца Классика 30 см;\r\nРолл Миядзаки (6 шт.);\r\nРолл Шинпачи (6 шт.).\r\n\r\nУсловия акции:\r\nАкция действует за семь дней до, в сам день рождения и семь дней после него;\r\nУкажите Ваш день рождения в Личном кабинете или назовите Оператору;\r\nМинимальная сумма заказа 650 рублей;\r\nВнимание! Дату рождения можно указать только один раз, изменить ее будет нельзя.",
@@ -29901,6 +29986,23 @@
   "source": "admitad",
   "end": "2027-08-31T23:59:00+00:00",
   "urlc": "https://kdbov.com/g/jiv3q1rc3ecedc2937b42e77510c9d/?i=3&erid=MvGzQC98w3Z1gMq1nSqMP42V"
+ },
+ {
+  "id": "1000000178780",
+  "name": "Выгодное предложение каждый день, скидка до 50%",
+  "desc": "Акция распространяется на один товар, товар меняется раз в сутки",
+  "code": "",
+  "merchant": "MirCli",
+  "logo": "http://cdn.admitad.com/campaign/images/2023/3/13/17152-5698b1c943bdc279.svg",
+  "url": "https://codeaven.com/g/t8ifao432lcedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1nSPECNAr",
+  "start": "2026-12-25T12:20:00+00:00",
+  "ins": "",
+  "cat": "Homeware",
+  "kind": "action",
+  "tag": "",
+  "source": "admitad",
+  "end": "2027-12-31T23:59:00+00:00",
+  "urlc": "https://codeaven.com/g/t8ifao432lcedc2937b4bb1376ef59/?i=3&erid=MvGzQC98w3Z1gMq1nSPECNAr"
  },
  {
   "id": "1000000174274",
