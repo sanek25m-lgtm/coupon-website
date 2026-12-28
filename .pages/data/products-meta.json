@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "admitad",
   "website_id": 3016388,
-  "imported_at": "2026-12-27T10:40:10Z",
-  "stock_verified_at": "2026-12-27T10:40:10Z",
+  "imported_at": "2026-12-28T12:03:55Z",
+  "stock_verified_at": "2026-12-28T12:03:55Z",
   "import_status": "ok",
   "stock_evidence_basis": "positive_signal_in_merchant_feed",
   "product_count": 300,
@@ -22,7 +22,7 @@
     }
   ],
   "limit_per_shop": 100,
-  "last_attempt_at": "2026-12-27T10:40:10Z",
+  "last_attempt_at": "2026-12-28T12:03:55Z",
   "last_error": null,
   "selection_report": {
     "feeds_total": 23,
@@ -40,23 +40,23 @@
       },
       {
         "name": "xcom-shop.ru",
-        "rows_read": 436148,
-        "eligible_rows": 435663,
-        "rejected_stock": 477,
-        "duplicate_rows": 256129,
+        "rows_read": 433514,
+        "eligible_rows": 433040,
+        "rejected_stock": 466,
+        "duplicate_rows": 253338,
         "rejected_fields_or_price": 8,
-        "unique_eligible": 179534,
+        "unique_eligible": 179702,
         "selected": 100,
-        "excluded_by_limit": 179434,
+        "excluded_by_limit": 179602,
         "below_limit_reason": null
       },
       {
         "name": "РЕДМОНД RU",
-        "rows_read": 861,
-        "eligible_rows": 861,
-        "unique_eligible": 861,
+        "rows_read": 849,
+        "eligible_rows": 849,
+        "unique_eligible": 849,
         "selected": 100,
-        "excluded_by_limit": 761,
+        "excluded_by_limit": 749,
         "below_limit_reason": null
       }
     ]
@@ -77,23 +77,23 @@
       },
       {
         "name": "xcom-shop.ru",
-        "rows_read": 436148,
-        "eligible_rows": 435663,
-        "rejected_stock": 477,
-        "duplicate_rows": 256129,
+        "rows_read": 433514,
+        "eligible_rows": 433040,
+        "rejected_stock": 466,
+        "duplicate_rows": 253338,
         "rejected_fields_or_price": 8,
-        "unique_eligible": 179534,
+        "unique_eligible": 179702,
         "selected": 100,
-        "excluded_by_limit": 179434,
+        "excluded_by_limit": 179602,
         "below_limit_reason": null
       },
       {
         "name": "РЕДМОНД RU",
-        "rows_read": 861,
-        "eligible_rows": 861,
-        "unique_eligible": 861,
+        "rows_read": 849,
+        "eligible_rows": 849,
+        "unique_eligible": 849,
         "selected": 100,
-        "excluded_by_limit": 761,
+        "excluded_by_limit": 749,
         "below_limit_reason": null
       }
     ]
