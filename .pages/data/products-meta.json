@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "admitad",
   "website_id": 3016388,
-  "imported_at": "2027-01-01T11:37:13Z",
-  "stock_verified_at": "2027-01-01T11:37:13Z",
+  "imported_at": "2027-01-02T10:44:03Z",
+  "stock_verified_at": "2027-01-02T10:44:03Z",
   "import_status": "ok",
   "stock_evidence_basis": "positive_signal_in_merchant_feed",
   "product_count": 300,
@@ -22,7 +22,7 @@
     }
   ],
   "limit_per_shop": 100,
-  "last_attempt_at": "2027-01-01T11:37:13Z",
+  "last_attempt_at": "2027-01-02T10:44:03Z",
   "last_error": null,
   "selection_report": {
     "feeds_total": 23,
@@ -40,14 +40,14 @@
       },
       {
         "name": "xcom-shop.ru",
-        "rows_read": 431865,
-        "eligible_rows": 431501,
-        "rejected_stock": 356,
-        "duplicate_rows": 253700,
+        "rows_read": 427129,
+        "eligible_rows": 426845,
+        "rejected_stock": 276,
+        "duplicate_rows": 253434,
         "rejected_fields_or_price": 8,
-        "unique_eligible": 177801,
+        "unique_eligible": 173411,
         "selected": 100,
-        "excluded_by_limit": 177701,
+        "excluded_by_limit": 173311,
         "below_limit_reason": null
       },
       {
@@ -77,14 +77,14 @@
       },
       {
         "name": "xcom-shop.ru",
-        "rows_read": 431865,
-        "eligible_rows": 431501,
-        "rejected_stock": 356,
-        "duplicate_rows": 253700,
+        "rows_read": 427129,
+        "eligible_rows": 426845,
+        "rejected_stock": 276,
+        "duplicate_rows": 253434,
         "rejected_fields_or_price": 8,
-        "unique_eligible": 177801,
+        "unique_eligible": 173411,
         "selected": 100,
-        "excluded_by_limit": 177701,
+        "excluded_by_limit": 173311,
         "below_limit_reason": null
       },
       {
